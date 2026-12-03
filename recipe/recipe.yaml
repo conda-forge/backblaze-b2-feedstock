@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: b2
-  version: "5.0.3"
+  version: "5.0.4"
 
 package:
   name: backblaze-b2
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/b2-${{ version }}.tar.gz
-  sha256: ffd86e0f6127592b078db94e0044c9ec13dfb85b46a379316dd9d617b1545494
+  sha256: cdb66732a0118ec7bcc0298211d387451cea14f6349544dbc7d6ec3d17e0bde9
 
 build:
   number: 0
